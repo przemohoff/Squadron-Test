@@ -1,5 +1,21 @@
 {
   "dependencies": {
+    "com.github.rostok.unitytoggletitlebar": {
+      "version": "https://github.com/rostok/UnityToggleTitleBar.git",
+      "depth": 0,
+      "source": "git",
+      "dependencies": {
+        "com.marijnzwemmer.unity-toolbar-extender": "https://github.com/marijnz/unity-toolbar-extender.git"
+      },
+      "hash": "81d1beb2a1c2e9599cf37d08a5be24afea8b4eea"
+    },
+    "com.marijnzwemmer.unity-toolbar-extender": {
+      "version": "https://github.com/marijnz/unity-toolbar-extender.git",
+      "depth": 0,
+      "source": "git",
+      "dependencies": {},
+      "hash": "d8ca120560d2f3c413853d18a38b80faf21024f3"
+    },
     "com.unity.ai.navigation": {
       "version": "2.0.9",
       "depth": 0,
