@@ -36,7 +36,7 @@ MonoBehaviour:
     m_Value: 6.4
   focalLength:
     m_OverrideState: 1
-    m_Value: 62
+    m_Value: 46
   bladeCount:
     m_OverrideState: 1
     m_Value: 9
@@ -80,7 +80,7 @@ MonoBehaviour:
     m_Value: 0
   intensity:
     m_OverrideState: 1
-    m_Value: 0.3
+    m_Value: 0.2
   response:
     m_OverrideState: 1
     m_Value: 0.8
@@ -104,11 +104,11 @@ MonoBehaviour:
     m_OverrideState: 0
     m_Value: 1
   threshold:
-    m_OverrideState: 0
+    m_OverrideState: 1
     m_Value: 0.9
   intensity:
-    m_OverrideState: 0
-    m_Value: 0
+    m_OverrideState: 1
+    m_Value: 0.5
   scatter:
     m_OverrideState: 0
     m_Value: 0.7

@@ -8,7 +8,6 @@ public sealed class CameraSwitcher : MonoBehaviour
 {
     [SerializeField] private Camera primaryCamera;
     [SerializeField] private Camera orbitCamera;
-    [SerializeField] private bool startWithOrbitCamera;
     [Header("Depth of Field")]
     [SerializeField] private Volume focusVolume;
     [SerializeField] private Transform focusTarget;
@@ -26,7 +25,6 @@ public sealed class CameraSwitcher : MonoBehaviour
             return;
         }
 
-        orbitActive = startWithOrbitCamera;
         ApplySelection();
         if (focusVolume != null)
             focusVolume.profile.TryGet(out depthOfField);
