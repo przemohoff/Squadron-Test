@@ -17,209 +17,8 @@ ModelImporter:
     removeConstantScaleCurves: 0
     motionNodeName: 
     animationImportErrors: 
-    animationImportWarnings: "\nClip 'Armature|001_Idle' has import animation warnings
-      that might lower retargeting quality:\nNote: Activate translation DOF on avatar
-      to improve retargeting quality.\n\t'CC_Base_Pelvis' has translation animation
-      that will be discarded.\n\t'CC_Base_L_Thigh' has translation animation that
-      will be discarded.\n\t'CC_Base_L_Calf' has translation animation that will
-      be discarded.\n\t'CC_Base_L_Foot' has translation animation that will be discarded.\n\t'CC_Base_L_ToeBase'
-      has translation animation that will be discarded.\n\t'CC_Base_L_ToeBase' is
-      inbetween humanoid transforms and has rotation animation that will be discarded.\n\t'CC_Base_R_Thigh'
-      has translation animation that will be discarded.\n\t'CC_Base_R_Calf' has translation
-      animation that will be discarded.\n\t'CC_Base_R_Foot' has translation animation
-      that will be discarded.\n\t'CC_Base_R_ToeBase' has translation animation that
-      will be discarded.\n\t'CC_Base_R_ToeBase' is inbetween humanoid transforms
-      and has rotation animation that will be discarded.\n\t'CC_Base_Waist' has translation
-      animation that will be discarded.\n\t'CC_Base_Spine01' has translation animation
-      that will be discarded.\n\t'CC_Base_Spine02' has translation animation that
-      will be discarded.\n\t'CC_Base_NeckTwist01' has translation animation that
-      will be discarded.\n\t'CC_Base_NeckTwist01' is inbetween humanoid transforms
-      and has rotation animation that will be discarded.\n\t'CC_Base_NeckTwist02'
-      has translation animation that will be discarded.\n\t'CC_Base_NeckTwist02'
-      is inbetween humanoid transforms and has rotation animation that will be discarded.\n\t'CC_Base_Head'
-      has translation animation that will be discarded.\n\t'CC_Base_L_Clavicle' has
-      translation animation that will be discarded.\n\t'CC_Base_L_Upperarm' has translation
-      animation that will be discarded.\n\t'CC_Base_L_Forearm' has translation animation
-      that will be discarded.\n\t'CC_Base_L_Hand' has translation animation that
-      will be discarded.\n\t'CC_Base_L_Pinky1' has translation animation that will
-      be discarded.\n\t'CC_Base_L_Pinky2' has translation animation that will be
-      discarded.\n\t'CC_Base_L_Pinky3' has translation animation that will be discarded.\n\t'CC_Base_L_Ring1'
-      has translation animation that will be discarded.\n\t'CC_Base_L_Ring2' has
-      translation animation that will be discarded.\n\t'CC_Base_L_Ring3' has translation
-      animation that will be discarded.\n\t'CC_Base_L_Mid1' has translation animation
-      that will be discarded.\n\t'CC_Base_L_Mid2' has translation animation that
-      will be discarded.\n\t'CC_Base_L_Mid3' has translation animation that will
-      be discarded.\n\t'CC_Base_L_Index1' has translation animation that will be
-      discarded.\n\t'CC_Base_L_Index2' has translation animation that will be discarded.\n\t'CC_Base_L_Index3'
-      has translation animation that will be discarded.\n\t'CC_Base_L_Thumb1' has
-      translation animation that will be discarded.\n\t'CC_Base_L_Thumb2' has translation
-      animation that will be discarded.\n\t'CC_Base_L_Thumb3' has translation animation
-      that will be discarded.\n\t'CC_Base_R_Clavicle' has translation animation that
-      will be discarded.\n\t'CC_Base_R_Clavicle' is inbetween humanoid transforms
-      and has rotation animation that will be discarded.\n\t'CC_Base_R_Upperarm'
-      has translation animation that will be discarded.\n\t'CC_Base_R_Forearm' has
-      translation animation that will be discarded.\n\t'CC_Base_R_Hand' has translation
-      animation that will be discarded.\n\t'CC_Base_R_Ring1' has translation animation
-      that will be discarded.\n\t'CC_Base_R_Ring2' has translation animation that
-      will be discarded.\n\t'CC_Base_R_Ring3' has translation animation that will
-      be discarded.\n\t'CC_Base_R_Mid1' has translation animation that will be discarded.\n\t'CC_Base_R_Mid2'
-      has translation animation that will be discarded.\n\t'CC_Base_R_Mid3' has translation
-      animation that will be discarded.\n\t'CC_Base_R_Thumb1' has translation animation
-      that will be discarded.\n\t'CC_Base_R_Thumb2' has translation animation that
-      will be discarded.\n\t'CC_Base_R_Thumb3' has translation animation that will
-      be discarded.\n\t'CC_Base_R_Index1' has translation animation that will be
-      discarded.\n\t'CC_Base_R_Index2' has translation animation that will be discarded.\n\t'CC_Base_R_Index3'
-      has translation animation that will be discarded.\n\t'CC_Base_R_Pinky1' has
-      translation animation that will be discarded.\n\t'CC_Base_R_Pinky2' has translation
-      animation that will be discarded.\n\t'CC_Base_R_Pinky3' has translation animation
-      that will be discarded.\n\nClip 'Armature|002_Discussion' has import animation
-      warnings that might lower retargeting quality:\nNote: Activate translation
-      DOF on avatar to improve retargeting quality.\n\t'CC_Base_Pelvis' has translation
-      animation that will be discarded.\n\t'CC_Base_L_Thigh' has translation animation
-      that will be discarded.\n\t'CC_Base_L_Calf' has translation animation that
-      will be discarded.\n\t'CC_Base_L_Foot' has translation animation that will
-      be discarded.\n\t'CC_Base_L_ToeBase' has translation animation that will be
-      discarded.\n\t'CC_Base_L_ToeBase' is inbetween humanoid transforms and has
-      rotation animation that will be discarded.\n\t'CC_Base_R_Thigh' has translation
-      animation that will be discarded.\n\t'CC_Base_R_Calf' has translation animation
-      that will be discarded.\n\t'CC_Base_R_Foot' has translation animation that
-      will be discarded.\n\t'CC_Base_R_ToeBase' has translation animation that will
-      be discarded.\n\t'CC_Base_R_ToeBase' is inbetween humanoid transforms and has
-      rotation animation that will be discarded.\n\t'CC_Base_Waist' has translation
-      animation that will be discarded.\n\t'CC_Base_Spine01' has translation animation
-      that will be discarded.\n\t'CC_Base_Spine02' has translation animation that
-      will be discarded.\n\t'CC_Base_NeckTwist01' has translation animation that
-      will be discarded.\n\t'CC_Base_NeckTwist01' is inbetween humanoid transforms
-      and has rotation animation that will be discarded.\n\t'CC_Base_NeckTwist02'
-      has translation animation that will be discarded.\n\t'CC_Base_NeckTwist02'
-      is inbetween humanoid transforms and has rotation animation that will be discarded.\n\t'CC_Base_Head'
-      has translation animation that will be discarded.\n\t'CC_Base_L_Clavicle' has
-      translation animation that will be discarded.\n\t'CC_Base_L_Upperarm' has translation
-      animation that will be discarded.\n\t'CC_Base_L_Forearm' has translation animation
-      that will be discarded.\n\t'CC_Base_L_Hand' has translation animation that
-      will be discarded.\n\t'CC_Base_L_Pinky1' has translation animation that will
-      be discarded.\n\t'CC_Base_L_Pinky2' has translation animation that will be
-      discarded.\n\t'CC_Base_L_Pinky3' has translation animation that will be discarded.\n\t'CC_Base_L_Ring1'
-      has translation animation that will be discarded.\n\t'CC_Base_L_Ring2' has
-      translation animation that will be discarded.\n\t'CC_Base_L_Ring3' has translation
-      animation that will be discarded.\n\t'CC_Base_L_Mid1' has translation animation
-      that will be discarded.\n\t'CC_Base_L_Mid2' has translation animation that
-      will be discarded.\n\t'CC_Base_L_Mid3' has translation animation that will
-      be discarded.\n\t'CC_Base_L_Index1' has translation animation that will be
-      discarded.\n\t'CC_Base_L_Index2' has translation animation that will be discarded.\n\t'CC_Base_L_Index3'
-      has translation animation that will be discarded.\n\t'CC_Base_L_Thumb1' has
-      translation animation that will be discarded.\n\t'CC_Base_L_Thumb2' has translation
-      animation that will be discarded.\n\t'CC_Base_L_Thumb3' has translation animation
-      that will be discarded.\n\t'CC_Base_R_Clavicle' has translation animation that
-      will be discarded.\n\t'CC_Base_R_Clavicle' is inbetween humanoid transforms
-      and has rotation animation that will be discarded.\n\t'CC_Base_R_Upperarm'
-      has translation animation that will be discarded.\n\t'CC_Base_R_Forearm' has
-      translation animation that will be discarded.\n\t'CC_Base_R_Hand' has translation
-      animation that will be discarded.\n\t'CC_Base_R_Ring1' has translation animation
-      that will be discarded.\n\t'CC_Base_R_Ring2' has translation animation that
-      will be discarded.\n\t'CC_Base_R_Ring3' has translation animation that will
-      be discarded.\n\t'CC_Base_R_Mid1' has translation animation that will be discarded.\n\t'CC_Base_R_Mid2'
-      has translation animation that will be discarded.\n\t'CC_Base_R_Mid3' has translation
-      animation that will be discarded.\n\t'CC_Base_R_Thumb1' has translation animation
-      that will be discarded.\n\t'CC_Base_R_Thumb2' has translation animation that
-      will be discarded.\n\t'CC_Base_R_Thumb3' has translation animation that will
-      be discarded.\n\t'CC_Base_R_Index1' has translation animation that will be
-      discarded.\n\t'CC_Base_R_Index2' has translation animation that will be discarded.\n\t'CC_Base_R_Index3'
-      has translation animation that will be discarded.\n\t'CC_Base_R_Pinky1' has
-      translation animation that will be discarded.\n\t'CC_Base_R_Pinky2' has translation
-      animation that will be discarded.\n\t'CC_Base_R_Pinky3' has translation animation
-      that will be discarded.\n\nClip 'Armature|003_Taking Notes' has import animation
-      warnings that might lower retargeting quality:\nNote: Activate translation
-      DOF on avatar to improve retargeting quality.\n\t'CC_Base_Pelvis' has translation
-      animation that will be discarded.\n\t'CC_Base_L_Thigh' has translation animation
-      that will be discarded.\n\t'CC_Base_L_Calf' has translation animation that
-      will be discarded.\n\t'CC_Base_L_Foot' has translation animation that will
-      be discarded.\n\t'CC_Base_L_ToeBase' has translation animation that will be
-      discarded.\n\t'CC_Base_L_ToeBase' is inbetween humanoid transforms and has
-      rotation animation that will be discarded.\n\t'CC_Base_R_Thigh' has translation
-      animation that will be discarded.\n\t'CC_Base_R_Calf' has translation animation
-      that will be discarded.\n\t'CC_Base_R_Foot' has translation animation that
-      will be discarded.\n\t'CC_Base_R_ToeBase' has translation animation that will
-      be discarded.\n\t'CC_Base_R_ToeBase' is inbetween humanoid transforms and has
-      rotation animation that will be discarded.\n\t'CC_Base_Waist' has translation
-      animation that will be discarded.\n\t'CC_Base_Spine01' has translation animation
-      that will be discarded.\n\t'CC_Base_Spine02' has translation animation that
-      will be discarded.\n\t'CC_Base_NeckTwist01' has translation animation that
-      will be discarded.\n\t'CC_Base_NeckTwist01' is inbetween humanoid transforms
-      and has rotation animation that will be discarded.\n\t'CC_Base_NeckTwist02'
-      has translation animation that will be discarded.\n\t'CC_Base_NeckTwist02'
-      is inbetween humanoid transforms and has rotation animation that will be discarded.\n\t'CC_Base_Head'
-      has translation animation that will be discarded.\n\t'CC_Base_L_Clavicle' has
-      translation animation that will be discarded.\n\t'CC_Base_L_Upperarm' has translation
-      animation that will be discarded.\n\t'CC_Base_L_Forearm' has translation animation
-      that will be discarded.\n\t'CC_Base_L_Hand' has translation animation that
-      will be discarded.\n\t'CC_Base_L_Pinky1' has translation animation that will
-      be discarded.\n\t'CC_Base_L_Pinky2' has translation animation that will be
-      discarded.\n\t'CC_Base_L_Pinky3' has translation animation that will be discarded.\n\t'CC_Base_L_Ring1'
-      has translation animation that will be discarded.\n\t'CC_Base_L_Ring2' has
-      translation animation that will be discarded.\n\t'CC_Base_L_Ring3' has translation
-      animation that will be discarded.\n\t'CC_Base_L_Mid1' has translation animation
-      that will be discarded.\n\t'CC_Base_L_Mid2' has translation animation that
-      will be discarded.\n\t'CC_Base_L_Mid3' has translation animation that will
-      be discarded.\n\t'CC_Base_L_Index1' has translation animation that will be
-      discarded.\n\t'CC_Base_L_Index2' has translation animation that will be discarded.\n\t'CC_Base_L_Index3'
-      has translation animation that will be discarded.\n\t'CC_Base_L_Thumb1' has
-      translation animation that will be discarded.\n\t'CC_Base_L_Thumb2' has translation
-      animation that will be discarded.\n\t'CC_Base_L_Thumb3' has translation animation
-      that will be discarded.\n\t'CC_Base_R_Clavicle' has translation animation that
-      will be discarded.\n\t'CC_Base_R_Clavicle' is inbetween humanoid transforms
-      and has rotation animation that will be discarded.\n\t'CC_Base_R_Upperarm'
-      has translation animation that will be discarded.\n\t'CC_Base_R_Forearm' has
-      translation animation that will be discarded.\n\t'CC_Base_R_Hand' has translation
-      animation that will be discarded.\n\t'CC_Base_R_Ring1' has translation animation
-      that will be discarded.\n\t'CC_Base_R_Ring2' has translation animation that
-      will be discarded.\n\t'CC_Base_R_Ring3' has translation animation that will
-      be discarded.\n\t'CC_Base_R_Mid1' has translation animation that will be discarded.\n\t'CC_Base_R_Mid2'
-      has translation animation that will be discarded.\n\t'CC_Base_R_Mid3' has translation
-      animation that will be discarded.\n\t'CC_Base_R_Thumb1' has translation animation
-      that will be discarded.\n\t'CC_Base_R_Thumb2' has translation animation that
-      will be discarded.\n\t'CC_Base_R_Thumb3' has translation animation that will
-      be discarded.\n\t'CC_Base_R_Index1' has translation animation that will be
-      discarded.\n\t'CC_Base_R_Index2' has translation animation that will be discarded.\n\t'CC_Base_R_Index3'
-      has translation animation that will be discarded.\n\t'CC_Base_R_Pinky1' has
-      translation animation that will be discarded.\n\t'CC_Base_R_Pinky2' has translation
-      animation that will be discarded.\n\t'CC_Base_R_Pinky3' has translation animation
-      that will be discarded.\n"
-    animationRetargetingWarnings: "\nRetargeting quality report for clip 'Armature|000_Apose':\n\tLeftLowerLeg
-      average position error 4.2 mm and maximum position error 4.2 mm at time 0:
-      0 (0.0%) Frame 0\n\tRightLowerLeg average position error 4.2 mm and maximum
-      position error 4.2 mm at time 0: 0 (0.0%) Frame 0\n\tLeftLowerArm average position
-      error 7.2 mm and maximum position error 7.2 mm at time 0: 0 (0.0%) Frame 0\n\tRightLowerArm
-      average position error 7.2 mm and maximum position error 7.2 mm at time 0:
-      0 (0.0%) Frame 0\n\nRetargeting quality report for clip 'Armature|001_Idle':\n\tLeftLowerLeg
-      average position error 7.5 mm and maximum position error 15.6 mm at time 2:28
-      (31.5%) Frame 148\n\tRightLowerLeg average position error 1.2 mm and maximum
-      position error 4.9 mm at time 6:16 (80.0%) Frame 376\n\tRightUpperArm average
-      position error 44.7 mm and maximum position error 46.4 mm at time 5:25 (69.1%)
-      Frame 325\n\tRightLowerArm average position error 40.2 mm and maximum position
-      error 42.4 mm at time 5:25 (69.1%) Frame 325\n\tRightHand average position
-      error 40.2 mm and maximum position error 42.6 mm at time 5:25 (69.1%) Frame
-      325\n\tHead average position error 13.6 mm and maximum position error 25.0
-      mm at time 2:27 (31.3%) Frame 147\n\nRetargeting quality report for clip 'Armature|002_Discussion':\n\tLeftLowerLeg
-      average position error 7.8 mm and maximum position error 15.3 mm at time 0:
-      0 (0.0%) Frame 0\n\tRightLowerLeg average position error 1.6 mm and maximum
-      position error 6.7 mm at time 6: 1 (75.4%) Frame 361\n\tRightUpperArm average
-      position error 40.0 mm and maximum position error 46.7 mm at time 5:47 (72.4%)
-      Frame 347\n\tRightLowerArm average position error 35.7 mm and maximum position
-      error 44.3 mm at time 5:29 (68.7%) Frame 329\n\tRightHand average position
-      error 33.1 mm and maximum position error 44.9 mm at time 4:44 (59.3%) Frame
-      284\n\tHead average position error 12.7 mm and maximum position error 25.2
-      mm at time 3:56 (49.3%) Frame 236\n\nRetargeting quality report for clip 'Armature|003_Taking
-      Notes':\n\tLeftLowerLeg average position error 10.0 mm and maximum position
-      error 15.6 mm at time 2:28 (38.0%) Frame 148\n\tRightLowerLeg average position
-      error 0.5 mm and maximum position error 1.4 mm at time 2:54 (44.7%) Frame 174\n\tLeftLowerArm
-      average position error 0.1 mm and maximum position error 1.1 mm at time 5:54
-      (91.0%) Frame 354\n\tRightUpperArm average position error 27.7 mm and maximum
-      position error 43.9 mm at time 0: 0 (0.0%) Frame 0\n\tRightLowerArm average
-      position error 29.7 mm and maximum position error 42.8 mm at time 5:16 (81.2%)
-      Frame 316\n\tRightHand average position error 24.7 mm and maximum position
-      error 39.0 mm at time 0: 0 (0.0%) Frame 0\n\tHead average position error 11.2
-      mm and maximum position error 20.9 mm at time 3:38 (56.0%) Frame 218\n"
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
     animationDoRetargetingWarnings: 1
     importAnimatedCustomProperties: 0
     importConstraints: 0
@@ -232,7 +31,7 @@ ModelImporter:
     extraUserProperties: []
     clipAnimations:
     - serializedVersion: 16
-      name: Armature|000_Apose
+      name: 000_Apose
       takeName: Armature|000_Apose
       internalID: 3025588072834381203
       firstFrame: 0
@@ -263,9 +62,9 @@ ModelImporter:
     - serializedVersion: 16
       name: Armature|001_Idle
       takeName: Armature|001_Idle
-      internalID: 1413888019302001348
+      internalID: -2335811906066290142
       firstFrame: 0
-      lastFrame: 470
+      lastFrame: 454
       wrapMode: 0
       orientationOffsetY: 0
       level: 0
@@ -292,7 +91,7 @@ ModelImporter:
     - serializedVersion: 16
       name: Armature|002_Discussion
       takeName: Armature|002_Discussion
-      internalID: 4884500993578119681
+      internalID: -2555674089995319764
       firstFrame: 0
       lastFrame: 479
       wrapMode: 0
@@ -321,9 +120,9 @@ ModelImporter:
     - serializedVersion: 16
       name: Armature|003_Taking Notes
       takeName: Armature|003_Taking Notes
-      internalID: -5612416310238197292
+      internalID: 1477857046531277767
       firstFrame: 0
-      lastFrame: 388
+      lastFrame: 449
       wrapMode: 0
       orientationOffsetY: 0
       level: 0
@@ -399,407 +198,7 @@ ModelImporter:
   importAnimation: 1
   humanDescription:
     serializedVersion: 3
-    human:
-    - boneName: CC_Base_Hip
-      humanName: Hips
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: CC_Base_L_Thigh
-      humanName: LeftUpperLeg
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: CC_Base_R_Thigh
-      humanName: RightUpperLeg
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: CC_Base_L_Calf
-      humanName: LeftLowerLeg
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: CC_Base_R_Calf
-      humanName: RightLowerLeg
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: CC_Base_L_Foot
-      humanName: LeftFoot
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: CC_Base_R_Foot
-      humanName: RightFoot
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: CC_Base_Waist
-      humanName: Spine
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: CC_Base_Spine01
-      humanName: Chest
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: CC_Base_Head
-      humanName: Head
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: CC_Base_L_Clavicle
-      humanName: LeftShoulder
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: CC_Base_L_Upperarm
-      humanName: LeftUpperArm
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: CC_Base_R_Upperarm
-      humanName: RightUpperArm
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: CC_Base_L_Forearm
-      humanName: LeftLowerArm
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: CC_Base_R_Forearm
-      humanName: RightLowerArm
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: CC_Base_L_Hand
-      humanName: LeftHand
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: CC_Base_R_Hand
-      humanName: RightHand
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: CC_Base_L_MidToe1
-      humanName: LeftToes
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: CC_Base_R_MidToe1
-      humanName: RightToes
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: CC_Base_L_Thumb1
-      humanName: Left Thumb Proximal
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: CC_Base_L_Thumb2
-      humanName: Left Thumb Intermediate
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: CC_Base_L_Thumb3
-      humanName: Left Thumb Distal
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: CC_Base_L_Index1
-      humanName: Left Index Proximal
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: CC_Base_L_Index2
-      humanName: Left Index Intermediate
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: CC_Base_L_Index3
-      humanName: Left Index Distal
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: CC_Base_L_Mid1
-      humanName: Left Middle Proximal
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: CC_Base_L_Mid2
-      humanName: Left Middle Intermediate
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: CC_Base_L_Mid3
-      humanName: Left Middle Distal
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: CC_Base_L_Ring1
-      humanName: Left Ring Proximal
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: CC_Base_L_Ring2
-      humanName: Left Ring Intermediate
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: CC_Base_L_Ring3
-      humanName: Left Ring Distal
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: CC_Base_L_Pinky1
-      humanName: Left Little Proximal
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: CC_Base_L_Pinky2
-      humanName: Left Little Intermediate
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: CC_Base_L_Pinky3
-      humanName: Left Little Distal
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: CC_Base_R_Thumb1
-      humanName: Right Thumb Proximal
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: CC_Base_R_Thumb2
-      humanName: Right Thumb Intermediate
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: CC_Base_R_Thumb3
-      humanName: Right Thumb Distal
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: CC_Base_R_Index1
-      humanName: Right Index Proximal
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: CC_Base_R_Index2
-      humanName: Right Index Intermediate
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: CC_Base_R_Index3
-      humanName: Right Index Distal
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: CC_Base_R_Mid1
-      humanName: Right Middle Proximal
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: CC_Base_R_Mid2
-      humanName: Right Middle Intermediate
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: CC_Base_R_Mid3
-      humanName: Right Middle Distal
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: CC_Base_R_Ring1
-      humanName: Right Ring Proximal
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: CC_Base_R_Ring2
-      humanName: Right Ring Intermediate
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: CC_Base_R_Ring3
-      humanName: Right Ring Distal
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: CC_Base_R_Pinky1
-      humanName: Right Little Proximal
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: CC_Base_R_Pinky2
-      humanName: Right Little Intermediate
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: CC_Base_R_Pinky3
-      humanName: Right Little Distal
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: CC_Base_Spine02
-      humanName: UpperChest
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
+    human: []
     skeleton:
     - name: sk_Mannequin(Clone)
       parentName: 
@@ -818,7 +217,7 @@ ModelImporter:
       scale: {x: 1, y: 1, z: 1}
     - name: CC_Base_Hip
       parentName: CC_Base_BoneRoot
-      position: {x: -0, y: -2.6435455e-20, z: 99.78589}
+      position: {x: -0, y: 0, z: 99.78589}
       rotation: {x: 0.70710605, y: -0, z: -0, w: 0.70710754}
       scale: {x: 1, y: 1, z: 1}
     - name: CC_Base_Pelvis
@@ -829,53 +228,13 @@ ModelImporter:
     - name: CC_Base_L_Thigh
       parentName: CC_Base_Pelvis
       position: {x: -9.364227, y: -1.9791477, z: 0.07677178}
-      rotation: {x: 0.0010921742, y: 0.072651796, z: 0.9973153, w: -0.0090999305}
+      rotation: {x: 0.0010921645, y: 0.072651796, z: 0.9973153, w: -0.009100064}
       scale: {x: 1, y: 1.0000001, z: 1.0000055}
     - name: CC_Base_L_Calf
       parentName: CC_Base_L_Thigh
       position: {x: -0.006727168, y: 45.315865, z: -0.0002023722}
       rotation: {x: 0.015502947, y: -0.00015756166, z: -0.00035904002, w: 0.9998798}
       scale: {x: 1, y: 1.0000001, z: 1}
-    - name: CC_Base_L_Foot
-      parentName: CC_Base_L_Calf
-      position: {x: 0.00008355768, y: 46.941517, z: 0.0059806495}
-      rotation: {x: 0.6246535, y: 0.038096827, z: -0.038152207, w: 0.7790385}
-      scale: {x: 0.9999998, y: 0.9999998, z: 0.9999997}
-    - name: CC_Base_L_ToeBaseShareBone
-      parentName: CC_Base_L_Foot
-      position: {x: 0.00016277842, y: 15.3621025, z: 0.00012606382}
-      rotation: {x: 0.13269515, y: -0.024696022, z: 0.013522506, w: 0.9907569}
-      scale: {x: 1.0000002, y: 1, z: 1}
-    - name: CC_Base_L_ToeBase
-      parentName: CC_Base_L_Foot
-      position: {x: 0.00016526598, y: 15.362114, z: 0.00013262033}
-      rotation: {x: 0.13269804, y: -0.024518242, z: 0.013546848, w: 0.9907606}
-      scale: {x: 1.0000001, y: 0.9999999, z: 1.0000001}
-    - name: CC_Base_L_PinkyToe1
-      parentName: CC_Base_L_ToeBase
-      position: {x: 2.8536196, y: 0.51671284, z: -0.5269323}
-      rotation: {x: -0.18507926, y: -0.035624333, z: 0.030967439, w: 0.9815893}
-      scale: {x: 1, y: 0.99999994, z: 1}
-    - name: CC_Base_L_RingToe1
-      parentName: CC_Base_L_ToeBase
-      position: {x: 1.4367605, y: 1.5862348, z: -0.12365988}
-      rotation: {x: -0.21036655, y: -0.05116403, z: 0.018807596, w: 0.9761017}
-      scale: {x: 1, y: 0.9999999, z: 1}
-    - name: CC_Base_L_MidToe1
-      parentName: CC_Base_L_ToeBase
-      position: {x: -0.00005952269, y: 2.4467843, z: 0.0000003874302}
-      rotation: {x: -0.13399053, y: -0.038539488, z: 0.008543041, w: 0.99019605}
-      scale: {x: 0.99999994, y: 0.99999994, z: 0.99999976}
-    - name: CC_Base_L_IndexToe1
-      parentName: CC_Base_L_ToeBase
-      position: {x: -1.6384573, y: 2.520387, z: 0.30884454}
-      rotation: {x: -0.14636347, y: -0.043425847, z: 0.0078071193, w: 0.98824644}
-      scale: {x: 0.99999994, y: 0.99999994, z: 0.99999994}
-    - name: CC_Base_L_BigToe1
-      parentName: CC_Base_L_ToeBase
-      position: {x: -3.8642657, y: 2.3549201, z: 0.044835135}
-      rotation: {x: -0.010877019, y: -0.000105536616, z: 0.002647624, w: 0.99993736}
-      scale: {x: 1, y: 1, z: 1}
     - name: CC_Base_L_CalfTwist01
       parentName: CC_Base_L_Calf
       position: {x: -0.000013358891, y: 0.000045740977, z: 0.0000051935203}
@@ -916,46 +275,6 @@ ModelImporter:
       position: {x: 0.000016328413, y: 0.000034900382, z: 0.000008056872}
       rotation: {x: 0.00000480275, y: 0.016082138, z: 0.0000062992985, w: 0.9998707}
       scale: {x: 1, y: 1, z: 1}
-    - name: CC_Base_R_Foot
-      parentName: CC_Base_R_Calf
-      position: {x: -0.0000768801, y: 46.941574, z: 0.005976224}
-      rotation: {x: 0.62465566, y: -0.038096156, z: 0.038151186, w: 0.7790369}
-      scale: {x: 0.99999976, y: 1, z: 0.9999998}
-    - name: CC_Base_R_ToeBase
-      parentName: CC_Base_R_Foot
-      position: {x: -0.00017225463, y: 15.362442, z: 0.00011205673}
-      rotation: {x: 0.13269547, y: 0.024518628, z: -0.013546622, w: 0.990761}
-      scale: {x: 1.0000001, y: 1.0000001, z: 0.99999994}
-    - name: CC_Base_R_BigToe1
-      parentName: CC_Base_R_ToeBase
-      position: {x: 3.8642762, y: 2.354981, z: 0.044829726}
-      rotation: {x: -0.010876736, y: 0.00010518056, z: -0.0026476625, w: 0.99993736}
-      scale: {x: 1, y: 1, z: 1}
-    - name: CC_Base_R_PinkyToe1
-      parentName: CC_Base_R_ToeBase
-      position: {x: -2.8536234, y: 0.5167406, z: -0.52693915}
-      rotation: {x: -0.18507592, y: 0.035624333, z: -0.030966822, w: 0.98159}
-      scale: {x: 1, y: 1, z: 1}
-    - name: CC_Base_R_RingToe1
-      parentName: CC_Base_R_ToeBase
-      position: {x: -1.4367595, y: 1.5862867, z: -0.12366596}
-      rotation: {x: -0.21036236, y: 0.051163856, z: -0.018807193, w: 0.9761026}
-      scale: {x: 0.99999994, y: 1, z: 0.99999994}
-    - name: CC_Base_R_IndexToe1
-      parentName: CC_Base_R_ToeBase
-      position: {x: 1.6384668, y: 2.5204568, z: 0.30884287}
-      rotation: {x: -0.14636014, y: 0.043427225, z: -0.007807044, w: 0.98824686}
-      scale: {x: 0.99999994, y: 0.99999994, z: 1}
-    - name: CC_Base_R_MidToe1
-      parentName: CC_Base_R_ToeBase
-      position: {x: 0.00005763769, y: 2.446842, z: -0.000002592802}
-      rotation: {x: -0.13398774, y: 0.038539376, z: -0.008542882, w: 0.99019647}
-      scale: {x: 0.99999976, y: 0.99999994, z: 1}
-    - name: CC_Base_R_ToeBaseShareBone
-      parentName: CC_Base_R_Foot
-      position: {x: -0.00017093588, y: 15.362427, z: 0.00011008978}
-      rotation: {x: 0.1326926, y: 0.024696432, z: -0.013522309, w: 0.9907573}
-      scale: {x: 0.99999994, y: 1.0000001, z: 0.9999999}
     - name: CC_Base_R_CalfTwist01
       parentName: CC_Base_R_Calf
       position: {x: 0.000016328413, y: 0.000034900382, z: 0.000008056872}
@@ -1316,6 +635,86 @@ ModelImporter:
       position: {x: 0.0017111376, y: 13.449197, z: 0.0037621558}
       rotation: {x: 0.000015552618, y: 0.007958263, z: -0.0000047233425, w: 0.99996835}
       scale: {x: 1.0000001, y: 1.0000001, z: 0.99999994}
+    - name: CC_Base_L_Foot
+      parentName: CC_Base_BoneRoot
+      position: {x: -7.7009845, y: 2.7553563, z: 5.628866}
+      rotation: {x: -0.008365706, y: -0.11534668, z: 0.99189126, w: 0.05269666}
+      scale: {x: 1, y: 0.9999999, z: 1.0000008}
+    - name: CC_Base_L_ToeBaseShareBone
+      parentName: CC_Base_L_Foot
+      position: {x: 0.00015960354, y: 15.362189, z: 0.00012636185}
+      rotation: {x: 0.13269433, y: -0.024695609, z: 0.013522414, w: 0.99075705}
+      scale: {x: 1.0000001, y: 1, z: 1.0000001}
+    - name: CC_Base_L_ToeBase
+      parentName: CC_Base_L_Foot
+      position: {x: 0.00016244501, y: 15.362198, z: 0.00013291836}
+      rotation: {x: 0.1326972, y: -0.024517821, z: 0.013546739, w: 0.99076074}
+      scale: {x: 1.0000001, y: 0.99999994, z: 1}
+    - name: CC_Base_L_PinkyToe1
+      parentName: CC_Base_L_ToeBase
+      position: {x: 2.8536167, y: 0.51671684, z: -0.5269344}
+      rotation: {x: -0.18507822, y: -0.03562432, z: 0.030967273, w: 0.9815895}
+      scale: {x: 0.9999999, y: 1, z: 0.99999976}
+    - name: CC_Base_L_RingToe1
+      parentName: CC_Base_L_ToeBase
+      position: {x: 1.4367576, y: 1.5862442, z: -0.12366128}
+      rotation: {x: -0.21036533, y: -0.051164053, z: 0.018807517, w: 0.97610193}
+      scale: {x: 0.9999998, y: 0.9999999, z: 1.0000001}
+    - name: CC_Base_L_MidToe1
+      parentName: CC_Base_L_ToeBase
+      position: {x: -0.00006258488, y: 2.4467967, z: -0.00000014901161}
+      rotation: {x: -0.13398966, y: -0.038539503, z: 0.008542981, w: 0.99019617}
+      scale: {x: 0.9999997, y: 0.99999976, z: 0.9999997}
+    - name: CC_Base_L_IndexToe1
+      parentName: CC_Base_L_ToeBase
+      position: {x: -1.6384597, y: 2.520403, z: 0.30884448}
+      rotation: {x: -0.14636254, y: -0.04342587, z: 0.007807058, w: 0.98824656}
+      scale: {x: 0.9999998, y: 0.99999976, z: 0.99999994}
+    - name: CC_Base_L_BigToe1
+      parentName: CC_Base_L_ToeBase
+      position: {x: -3.8642664, y: 2.354933, z: 0.044838294}
+      rotation: {x: -0.010876934, y: -0.00010555642, z: 0.002647525, w: 0.99993736}
+      scale: {x: 0.9999998, y: 0.9999998, z: 0.9999999}
+    - name: CC_Base_R_Foot
+      parentName: CC_Base_BoneRoot
+      position: {x: 7.701017, y: 2.7553709, z: 5.6287055}
+      rotation: {x: 0.00836551, y: -0.115347385, z: 0.9918912, w: -0.052696414}
+      scale: {x: 1.0000004, y: 1.0000002, z: 1.0000029}
+    - name: CC_Base_R_ToeBase
+      parentName: CC_Base_R_Foot
+      position: {x: -0.00016793143, y: 15.362203, z: 0.000111460686}
+      rotation: {x: 0.13269712, y: 0.024518123, z: -0.013546798, w: 0.99076074}
+      scale: {x: 1, y: 0.9999999, z: 1}
+    - name: CC_Base_R_BigToe1
+      parentName: CC_Base_R_ToeBase
+      position: {x: 3.8642714, y: 2.35495, z: 0.04483977}
+      rotation: {x: -0.010876888, y: 0.00010524679, z: -0.0026476777, w: 0.99993736}
+      scale: {x: 1, y: 0.9999998, z: 0.99999994}
+    - name: CC_Base_R_PinkyToe1
+      parentName: CC_Base_R_ToeBase
+      position: {x: -2.853624, y: 0.5167239, z: -0.526945}
+      rotation: {x: -0.18507805, y: 0.035624508, z: -0.03096731, w: 0.98158956}
+      scale: {x: 1.0000001, y: 1, z: 1}
+    - name: CC_Base_R_RingToe1
+      parentName: CC_Base_R_ToeBase
+      position: {x: -1.4367576, y: 1.5862541, z: -0.1236698}
+      rotation: {x: -0.2103648, y: 0.05116394, z: -0.018807482, w: 0.97610205}
+      scale: {x: 0.99999994, y: 0.99999976, z: 0.9999999}
+    - name: CC_Base_R_IndexToe1
+      parentName: CC_Base_R_ToeBase
+      position: {x: 1.6384635, y: 2.5204177, z: 0.30884558}
+      rotation: {x: -0.14636199, y: 0.043427274, z: -0.007807161, w: 0.98824656}
+      scale: {x: 0.99999976, y: 1, z: 0.99999994}
+    - name: CC_Base_R_MidToe1
+      parentName: CC_Base_R_ToeBase
+      position: {x: 0.000055737793, y: 2.4468017, z: -0.0000024437904}
+      rotation: {x: -0.13398945, y: 0.038539443, z: -0.008542996, w: 0.9901962}
+      scale: {x: 0.99999994, y: 1, z: 1.0000002}
+    - name: CC_Base_R_ToeBaseShareBone
+      parentName: CC_Base_R_Foot
+      position: {x: -0.00016923342, y: 15.36219, z: 0.00011098385}
+      rotation: {x: 0.1326944, y: 0.024695933, z: -0.013522492, w: 0.99075705}
+      scale: {x: 1.0000001, y: 0.99999994, z: 0.9999999}
     - name: mannequin
       parentName: sk_Mannequin(Clone)
       position: {x: -0, y: 0, z: 0}
@@ -1330,12 +729,12 @@ ModelImporter:
     feetSpacing: 0
     globalScale: 1
     rootMotionBoneName: CC_Base_BoneRoot
-    hasTranslationDoF: 1
+    hasTranslationDoF: 0
     hasExtraRoot: 1
     skeletonHasParents: 1
   lastHumanDescriptionAvatarSource: {instanceID: 0}
   autoGenerateAvatarMappingIfUnspecified: 1
-  animationType: 3
+  animationType: 2
   humanoidOversampling: 1
   avatarSetup: 1
   addHumanoidExtraRootOnlyWhenUsingAvatar: 1

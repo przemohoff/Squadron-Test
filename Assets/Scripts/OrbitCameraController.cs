@@ -51,7 +51,7 @@ public sealed class OrbitCameraController : MonoBehaviour
         distance = Mathf.Max(0.001f, initialOffset.magnitude);
         yaw = Mathf.Atan2(-initialOffset.x, -initialOffset.z) * Mathf.Rad2Deg;
         pitch = Mathf.Asin(Mathf.Clamp(initialOffset.y / distance, -1f, 1f)) * Mathf.Rad2Deg;
-        // Keep the exact authored framing, even when the camera does not point at the pivot.
+        
         viewRotationOffset = Quaternion.Inverse(Quaternion.Euler(pitch, yaw, 0f)) * initialRotation;
         dragging = false;
         transform.SetPositionAndRotation(Pivot + initialOffset, initialRotation);
@@ -95,7 +95,6 @@ public sealed class OrbitCameraController : MonoBehaviour
             float scroll = mouse.scroll.ReadValue().y;
             if (!overUI && !Mathf.Approximately(scroll, 0f))
             {
-                // Input System 1.17 normalizes wheel ticks by default; legacy Windows settings use 120.
                 if (InputSystem.settings.scrollDeltaBehavior == InputSettings.ScrollDeltaBehavior.KeepPlatformSpecificInputRange
                     && (Application.platform == RuntimePlatform.WindowsPlayer || Application.platform == RuntimePlatform.WindowsEditor))
                     scroll /= 120f;
